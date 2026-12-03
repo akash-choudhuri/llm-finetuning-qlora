@@ -1,0 +1,17 @@
+{
+  "model_id": "google/gemma-3-4b-it",
+  "output_dir": "outputs/gemma3-4b-qlora",
+  "max_seq_length": 1024,
+  "load_in_4bit": true,
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "target_modules": ["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"],
+  "learning_rate": 0.0002,
+  "num_train_epochs": 3,
+  "per_device_train_batch_size": 4,
+  "gradient_accumulation_steps": 4,
+  "warmup_ratio": 0.03,
+  "logging_steps": 10,
+  "seed": 42
+}
